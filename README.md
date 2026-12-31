@@ -36,7 +36,25 @@ This project uses Artificial Intelligence and Machine Learning to identify suspi
 
 ```bash
 py -m streamlit run app.py
-```
+``` 
+## Dataset
+
+The dataset used in this project is the Fake Job Postings dataset.
+
+Download from:
+https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction
+
+After downloading, place the CSV file inside the Dataset folder.
+
+## Installation
+
+Install the required libraries:
+
+pip install pandas numpy scikit-learn streamlit joblib
+
+## Run Application
+
+py -m streamlit run app.py
 
 ## Disclaimer
 Predictions are not proof of fraud. Always verify employers through official sources.
